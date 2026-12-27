@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GameCask: Windows games, at home on Linux</title>
+  <meta name="description" content="GameCask installs Windows games into Bottles on Linux, adds them to Steam with artwork and controller layouts, and syncs your saves between PCs through your own Google Drive.">
+  <meta name="theme-color" content="#0d0b14">
+  <meta property="og:title" content="GameCask">
+  <meta property="og:description" content="Windows games, at home on Linux.">
+  <meta property="og:image" content="assets/library.webp">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="glow" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <nav>
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/icon.svg" alt="">GameCask</a>
+      <div class="links">
+        <a href="#features">Features</a>
+        <a href="#saves">Save sync</a>
+        <a href="#install">Install</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
+      <a class="button ghost small" href="https://github.com/mjcrix-alt/gamecask">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap">
+      <img class="icon reveal" src="assets/icon.svg" alt="GameCask icon">
+      <div class="eyebrow reveal" style="--delay:.08s">For Fedora and other Linux desktops</div>
+      <h1 class="reveal" style="--delay:.14s">Windows games, <span class="gradient-text">at home on Linux.</span></h1>
+      <p class="lead reveal" style="--delay:.22s">
+        GameCask installs your Windows games into Bottles in the background, adds them to Steam
+        with artwork and controller layouts, and keeps your saves in sync between your PCs.
+      </p>
+      <div class="actions reveal" style="--delay:.3s">
+        <a class="button primary" href="https://github.com/mjcrix-alt/gamecask">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+          Get GameCask on GitHub
+        </a>
+        <a class="button ghost" href="#install">How to install</a>
+      </div>
+      <div class="showcase reveal" style="--delay:.4s" id="showcase">
+        <div class="screen">
+          <img src="assets/library.webp" srcset="assets/library-small.webp 1170w, assets/library.webp 2340w" sizes="(max-width: 1100px) 100vw, 1080px" width="2340" height="1500" alt="GameCask's library, showing game covers with play, settings and uninstall buttons">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Everything between the installer and <span class="gradient-text">pressing Play</span></h2>
+        <p>Point GameCask at a game's installer. It handles the rest, and keeps your PC usable while it works.</p>
+      </div>
+      <div class="features">
+        <article class="feature reveal">
+          <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></div>
+          <h3>Installs in the background</h3>
+          <p>Runs Windows installers silently in their own Bottle, with the Visual C++ and DirectX parts games need.</p>
+        </article>
+        <article class="feature reveal" style="--delay:.08s">
+          <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="12" rx="6"/><path d="M7 11v4M5 13h4"/><circle cx="16" cy="12" r="1"/><circle cx="18" cy="14" r="1"/></svg></div>
+          <h3>Ready in Steam</h3>
+          <p>Adds each game to Steam with cover art from SteamGridDB, and sets up back-paddle controller layouts.</p>
+        </article>
+        <article class="feature reveal" style="--delay:.16s">
+          <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.78A6 6 0 0 0 4.5 12.5 3.5 3.5 0 0 0 6 19Z"/><path d="m9 14 2 2 4-4"/></svg></div>
+          <h3>Saves on every PC</h3>
+          <p>Finds each game's saves by itself and syncs them through your own Google Drive.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></div>
+          <h3>Storage manager</h3>
+          <p>See what each game takes on each drive, and move games between drives without breaking them.</p>
+        </article>
+        <article class="feature reveal" style="--delay:.08s">
+          <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h12"/><path d="m11 7 5 5-5 5"/><path d="M20 4v16"/></svg></div>
+          <h3>Brings in what you have</h3>
+          <p>Imports games already set up in Bottles, keeps your own Steam shortcuts and copies their saves across.</p>
+        </article>
+        <article class="feature reveal" style="--delay:.16s">
+          <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a10 10 0 1 1 10-10"/><path d="M12 6v6l3 2"/><path d="m17 17 2 2 3-3"/></svg></div>
+          <h3>Keeps your PC responsive</h3>
+          <p>Limits how many cores and how much memory an installer can use, so you can keep playing while it unpacks.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="saves">
+    <div class="wrap">
+      <div class="spotlight">
+        <div class="copy reveal">
+          <h2>Pick up where you left off, <span class="gradient-text">on any PC</span></h2>
+          <p>Quit a game on your desktop and carry on from the same save on your laptop. GameCask keeps a copy of your saves in a GameCask folder in your own Google Drive.</p>
+          <ul class="checks">
+            <li>Finds saves automatically, even in unusual folders</li>
+            <li>Leaves graphics and control settings on each PC</li>
+            <li>Keeps the last five versions, so a bad save is never final</li>
+            <li>Can only see files it created, never the rest of your Drive</li>
+          </ul>
+        </div>
+        <div class="screen tilt reveal" style="--delay:.12s">
+          <img src="assets/saves.webp" srcset="assets/saves-small.webp 650w, assets/saves.webp 1300w" sizes="(max-width: 860px) 100vw, 640px" width="1300" height="1240" loading="lazy" alt="GameCask's Saves tab, listing each game's saves, when they were synced and from which PC">
+        </div>
+      </div>
+
+      <div class="spotlight reverse">
+        <div class="copy reveal">
+          <h2>Every gigabyte, <span class="gradient-text">accounted for</span></h2>
+          <p>Steam-style storage view for your Bottles. See how full each drive is, which games are the biggest, and move a game to another drive in one click.</p>
+          <ul class="checks">
+            <li>Copies and checks a game before removing the original</li>
+            <li>Choose which drive to install new games to</li>
+            <li>Steam shortcuts and saves keep working after a move</li>
+          </ul>
+        </div>
+        <div class="screen tilt reveal" style="--delay:.12s">
+          <img src="assets/storage.webp" srcset="assets/storage-small.webp 634w, assets/storage.webp 1268w" sizes="(max-width: 860px) 100vw, 640px" width="1268" height="1340" loading="lazy" alt="GameCask's Storage window, showing two drives, how full they are, and each game's size with a Move button">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Set up save sync in a minute</h2>
+        <p>No accounts to create and nothing to host. Your saves stay in your Drive.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><h3>Sign in</h3><p>Open the Saves tab and sign in to Google Drive in your browser.</p></div>
+        <div class="step reveal" style="--delay:.08s"><h3>Name your PC</h3><p>Give each PC a name, so you can see where your saves came from.</p></div>
+        <div class="step reveal" style="--delay:.16s"><h3>Play</h3><p>Saves upload when you quit a game, and come down before you start it elsewhere.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Install <span class="gradient-text">GameCask</span></h2>
+        <p>GameCask runs on any up-to-date Linux desktop with Steam. Pick your distro, then follow the steps.</p>
+      </div>
+      <div class="install reveal">
+        <div class="tabs" role="tablist" aria-label="Linux distribution"><button class="tab active" type="button" role="tab" aria-selected="true" aria-controls="panel-fedora" id="tab-fedora">Fedora</button><button class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-ubuntu" id="tab-ubuntu">Ubuntu & Debian</button><button class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-arch" id="tab-arch">Arch</button><button class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-opensuse" id="tab-opensuse">openSUSE</button><span class="tab-indicator" aria-hidden="true"></span></div>
+        <ol class="install-steps">
+          <li>
+            <h3>Install what GameCask needs</h3>
+          <div class="panel active" role="tabpanel" id="panel-fedora" aria-labelledby="tab-fedora">
+            <p class="for">Fedora 41 or newer. Tested here.</p>
+            <div class="code"><pre><code>sudo dnf install git python3-gobject gtk4 libadwaita python3-vdf xorg-x11-server-Xvfb pulseaudio-utils flatpak</code></pre><button class="copy" type="button" aria-label="Copy">Copy</button></div>
+          </div>
+          <div class="panel" role="tabpanel" id="panel-ubuntu" aria-labelledby="tab-ubuntu" hidden>
+            <p class="for">Ubuntu 25.04 or newer, or Debian 13 or newer. Ubuntu 24.04 is too old.</p>
+            <div class="code"><pre><code>sudo apt install git python3-gi gir1.2-gtk-4.0 gir1.2-adw-1 python3-vdf xvfb pulseaudio-utils flatpak</code></pre><button class="copy" type="button" aria-label="Copy">Copy</button></div>
+          </div>
+          <div class="panel" role="tabpanel" id="panel-arch" aria-labelledby="tab-arch" hidden>
+            <p class="for">Arch Linux and distros based on it, such as EndeavourOS and Manjaro.</p>
+            <div class="code"><pre><code>sudo pacman -S --needed git python-gobject gtk4 libadwaita python-vdf xorg-server-xvfb libpulse flatpak</code></pre><button class="copy" type="button" aria-label="Copy">Copy</button></div>
+          </div>
+          <div class="panel" role="tabpanel" id="panel-opensuse" aria-labelledby="tab-opensuse" hidden>
+            <p class="for">openSUSE Tumbleweed, or Leap 16 or newer.</p>
+            <div class="code"><pre><code>sudo zypper install git python3-gobject python3-gobject-Gdk typelib-1_0-Gtk-4_0 typelib-1_0-Adw-1 python3-vdf xvfb-run pulseaudio-utils flatpak</code></pre><button class="copy" type="button" aria-label="Copy">Copy</button></div>
+          </div>
+          </li>
+          <li>
+            <h3>Install Bottles</h3>
+            <p>GameCask runs games in Bottles. Its Flatpak is the version the Bottles team supports on every distro.</p>
+            <div class="code"><pre><code>flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+flatpak install flathub com.usebottles.bottles</code></pre><button class="copy" type="button" aria-label="Copy">Copy</button></div>
+          </li>
+          <li>
+            <h3>Download GameCask</h3>
+            <div class="code"><pre><code>git clone https://github.com/mjcrix-alt/gamecask.git ~/gamecask</code></pre><button class="copy" type="button" aria-label="Copy">Copy</button></div>
+          </li>
+          <li>
+            <h3>Add it to your app menu</h3>
+            <div class="code"><pre><code>mkdir -p ~/.local/share/applications
+sed -e "s|^Exec=.*|Exec=python3 $HOME/gamecask/main.py|" \
+    -e "s|^Icon=.*|Icon=$HOME/gamecask/icons/hicolor/scalable/apps/io.github.mjcrix.GameCask.svg|" \
+    ~/gamecask/gamecask.desktop &gt; ~/.local/share/applications/io.github.mjcrix.GameCask.desktop</code></pre><button class="copy" type="button" aria-label="Copy">Copy</button></div>
+            <p>Then open GameCask from your app menu, or run <code>python3 ~/gamecask/main.py</code>.</p>
+          </li>
+        </ol>
+        <div class="note">
+          <strong>You'll also need Steam</strong>, installed from your distro or Flathub and signed in once. To update GameCask later, run <code>git -C ~/gamecask pull</code>.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta reveal">
+        <h2>Free and open source</h2>
+        <p>GameCask is a GTK4 and libadwaita app for Linux. Get the code, report problems or suggest features on GitHub.</p>
+        <a class="button primary" href="https://github.com/mjcrix-alt/gamecask">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+          View GameCask on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/icon.svg" alt="">GameCask</a>
+      <span>Not affiliated with Valve, Google or the Bottles project.</span>
+      <div class="links">
+        <a href="privacy.html">Privacy policy</a>
+        <a href="mailto:gamecask-support@googlegroups.com">Support</a>
+        <a href="https://github.com/mjcrix-alt/gamecask">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>
