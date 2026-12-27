@@ -59,13 +59,13 @@
     <div class="wrap">
       <div class="section-head reveal">
         <h2>Everything between the installer and <span class="gradient-text">pressing Play</span></h2>
-        <p>Point GameCask at a game's installer. It handles the rest, and keeps your PC usable while it works.</p>
+        <p>Point GameCask at a game's installer, such as a GOG offline installer, or at the game's own folder. It handles the rest, and keeps your PC usable while it works.</p>
       </div>
       <div class="features">
         <article class="feature reveal">
           <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></div>
           <h3>Installs in the background</h3>
-          <p>Runs Windows installers silently in their own Bottle, with the Visual C++ and DirectX parts games need.</p>
+          <p>Runs setup programs and .msi packages silently in their own Bottle, or copies in games that need no installer.</p>
         </article>
         <article class="feature reveal" style="--delay:.08s">
           <div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="12" rx="6"/><path d="M7 11v4M5 13h4"/><circle cx="16" cy="12" r="1"/><circle cx="18" cy="14" r="1"/></svg></div>
@@ -158,19 +158,19 @@
             <h3>Install what GameCask needs</h3>
           <div class="panel active" role="tabpanel" id="panel-fedora" aria-labelledby="tab-fedora">
             <p class="for">Fedora 41 or newer. Tested here.</p>
-            <div class="code"><pre><code>sudo dnf install git python3-gobject gtk4 libadwaita python3-vdf xorg-x11-server-Xvfb pulseaudio-utils flatpak</code></pre><button class="copy" type="button" aria-label="Copy">Copy</button></div>
+            <div class="code"><pre><code>sudo dnf install git python3-gobject gtk4 libadwaita python3-vdf python3-pyyaml xorg-x11-server-Xvfb pulseaudio-utils flatpak</code></pre><button class="copy" type="button" aria-label="Copy">Copy</button></div>
           </div>
           <div class="panel" role="tabpanel" id="panel-ubuntu" aria-labelledby="tab-ubuntu" hidden>
             <p class="for">Ubuntu 25.04 or newer, or Debian 13 or newer. Ubuntu 24.04 is too old.</p>
-            <div class="code"><pre><code>sudo apt install git python3-gi gir1.2-gtk-4.0 gir1.2-adw-1 python3-vdf xvfb pulseaudio-utils flatpak</code></pre><button class="copy" type="button" aria-label="Copy">Copy</button></div>
+            <div class="code"><pre><code>sudo apt install git python3-gi gir1.2-gtk-4.0 gir1.2-adw-1 python3-vdf python3-yaml xvfb pulseaudio-utils flatpak</code></pre><button class="copy" type="button" aria-label="Copy">Copy</button></div>
           </div>
           <div class="panel" role="tabpanel" id="panel-arch" aria-labelledby="tab-arch" hidden>
             <p class="for">Arch Linux and distros based on it, such as EndeavourOS and Manjaro.</p>
-            <div class="code"><pre><code>sudo pacman -S --needed git python-gobject gtk4 libadwaita python-vdf xorg-server-xvfb libpulse flatpak</code></pre><button class="copy" type="button" aria-label="Copy">Copy</button></div>
+            <div class="code"><pre><code>sudo pacman -S --needed git python-gobject gtk4 libadwaita python-vdf python-yaml xorg-server-xvfb libpulse flatpak</code></pre><button class="copy" type="button" aria-label="Copy">Copy</button></div>
           </div>
           <div class="panel" role="tabpanel" id="panel-opensuse" aria-labelledby="tab-opensuse" hidden>
             <p class="for">openSUSE Tumbleweed, or Leap 16 or newer.</p>
-            <div class="code"><pre><code>sudo zypper install git python3-gobject python3-gobject-Gdk typelib-1_0-Gtk-4_0 typelib-1_0-Adw-1 python3-vdf xvfb-run pulseaudio-utils flatpak</code></pre><button class="copy" type="button" aria-label="Copy">Copy</button></div>
+            <div class="code"><pre><code>sudo zypper install git python3-gobject python3-gobject-Gdk typelib-1_0-Gtk-4_0 typelib-1_0-Adw-1 python3-vdf python3-PyYAML xvfb-run pulseaudio-utils flatpak</code></pre><button class="copy" type="button" aria-label="Copy">Copy</button></div>
           </div>
           </li>
           <li>
